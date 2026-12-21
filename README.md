@@ -9,7 +9,6 @@
 | --- | --- |
 | [`EXP/`](EXP/) | 实验一至五的固件工程、要求模板与实验报告 |
 | [`EXP/resources/`](EXP/resources/) | 实验指导书与 miniSTM32 开发板资料 |
-| [`CCP/`](CCP/) | 综合课程设计资料与 [LaTeX 报告模板](<CCP/report(template)/>) |
 | [`resources/`](resources/) | 课程共用参考资料与教师提供的工程模板 |
 | [`stm32f1-spl-platform/`](stm32f1-spl-platform/) | STM32F1 SPL 平台子模块 |
 
@@ -60,7 +59,3 @@ ls /dev/tty.usb*
 stm32flash /dev/tty.usbserial-XXXX
 stm32flash -b 115200 -w SERIAL_TRANSMISSION.bin -v -g 0x0 /dev/tty.usbserial-XXXX
 ```
-
-## 报告模板
-
-`CCP/report(template)/` 提供综合课程设计 LaTeX 报告模板，可在该目录运行 `tectonic template.tex` 编译，也可配合自带的 `.latexmkrc` 用 `latexmk` 编译。
